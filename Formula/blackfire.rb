@@ -4,14 +4,14 @@ require 'formula'
 
 class Blackfire < Formula
     homepage 'https://blackfire.io'
-    version '2026.11.1'
+    version '2026.12.0'
 
     if Hardware::CPU.arm?
-        url 'https://packages.blackfire.io/blackfire/2026.11.1/blackfire-darwin_arm64.pkg.tar.gz'
-        sha256 '73582760023e4e850e6de0ac382115fb5b1c9c1737d0537ae580cec40f32ddb9'
+        url 'https://packages.blackfire.io/blackfire/2026.12.0/blackfire-darwin_arm64.pkg.tar.gz'
+        sha256 '33e71919cae18b7629e17326260c86ae264c1f722e004f984242f38b91ad2c0c'
     else
-        url 'https://packages.blackfire.io/blackfire/2026.11.1/blackfire-darwin_amd64.pkg.tar.gz'
-        sha256 'ec0330ff06e056d3f0963cb8ab52ace81645cb3c3244635f5a0f84c40e6ff30a'
+        url 'https://packages.blackfire.io/blackfire/2026.12.0/blackfire-darwin_amd64.pkg.tar.gz'
+        sha256 'e159679250c3781d3bec9b9737fa9b052fd361882e14763c483b1b885c33cbab'
     end
 
     conflicts_with "blackfire-agent", because: "blackfire replaces the blackfire-agent package"
